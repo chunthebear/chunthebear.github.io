@@ -41,6 +41,10 @@ td:first-child {
 
 <table>
   <tr>
+    <td>2026 12</td>
+    <td>Invited to NUS for a talk, hosted by Christophe Jouffrais.</td>
+  </tr>
+  <tr>
     <td>2026 11</td>
     <td>I have been selected as a Google PhD Fellow. I feel fortunate to have this opportunity to further my research and contribute to the field of accessibility.</td>
   </tr>
